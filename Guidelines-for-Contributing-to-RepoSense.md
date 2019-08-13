@@ -15,7 +15,8 @@ Wherever possible, try to ensure that new features, behavioral changes and/or bu
 ### Updating of Documentation
 Ensure that any changes that will render any part of the documentations to be outdated (such as UI updates, feature or behavioral changes) are updated accordingly.
 
-### Commit Messages
+### Commit Messages when Making a PR
+Note that PRs will be squashed before merging into the master branch. While it is not necessary to follow the guidelines on commit messages for individual commits, please ensure that the guidelines on commit message title and body are followed when making a PR.
 #### For title of the PR
 Ensure that the PR title follow the following convention.
 * **Format**: [`PR Number`] `Area affected`: `Summary of change`
