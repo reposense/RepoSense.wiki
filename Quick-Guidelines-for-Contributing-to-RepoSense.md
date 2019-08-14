@@ -48,4 +48,6 @@ Let's display the commit message body below each commit message title
 so that users get more clarity to the purpose of each commits.
 ```
 
+Also, each line in the commit message body should be limited to 72 characters.
+
 Refer to the guide [here](https://oss-generic.github.io/process/docs/FormatsAndConventions.html#commit-message) for more information.
