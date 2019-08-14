@@ -1,7 +1,7 @@
 This serves to guide the new developers who wish to make a pull request (PR) to RepoSense.
 
 # When working on something
-When your work is still in-progress, you may make a draft PR (refer to the guide [here](https://help.github.com/en/articles/changing-the-stage-of-a-pull-request) on how to make a draft PR).
+When your work is still in-progress, you may make a draft PR (refer to the guide [here](https://github.blog/2019-02-14-introducing-draft-pull-requests/).
 
 # Checklist before asking for a review
 Ensure that the following items are checked before asking for a review:
