@@ -56,7 +56,7 @@ Surge.sh is a platform for hosting the RepoSense report and documentation previe
 For authentication, two secrets are used in GitHub Actions:
 
 1. `SURGE_LOGIN` - Holds the email address to use for the Surge.sh account
-2. `SURGE_TOKEN` - Holds the secret account token generated for the above account
+2. `SURGE_TOKEN` - Holds the secret account token generated for the above account (generated using `surge token`)
 
 The `surge` command automatically detects the existence of these two environment variables and use them for authentication when deploying the RepoSense report and documentation build previews.
 
